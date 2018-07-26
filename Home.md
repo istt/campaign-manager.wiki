@@ -1,5 +1,9 @@
 # ISTT SMS Campaign Manager Application
 
+## TOC
+
+* [Send SMS via VAS Cloud](vas-cloud-sms.md)
+
 ## Features
 
 Current workflow of Campaign Management Portal:
